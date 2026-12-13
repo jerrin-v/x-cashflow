@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
-| Sun 13 Dec 2026, 4:18:48 PM UAE<br><sub>Sun 13 Dec 2026, 12:18:48 PM UTC</sub> | project and payment edits now save to the cloud; phone Settings rebuilt like X-Jobs; equal side padding on phone and tablet; tablet payments table no longer cut off | v1.0.32 | [`720b816`](https://github.com/jerrin-v/x-cashflow/commit/720b816163b4a01476a830f0b546a94dcbdc13c9) |
-| Sun 13 Dec 2026, 3:53:10 PM UAE<br><sub>Sun 13 Dec 2026, 11:53:10 AM UTC</sub> | main action buttons 240px wide on desktop and tablet; 44px fields and buttons on phones; fixes Save payment squeezed to 32px on phones | v1.0.31 | [`c7aac97`](https://github.com/jerrin-v/x-cashflow/commit/c7aac97fe782507cf3e359c8aca94e648ea6e7d5) |
-| Sun 13 Dec 2026, 3:42:49 PM UAE<br><sub>Sun 13 Dec 2026, 11:42:49 AM UTC</sub> | our own dropdown list, calendar and time picker in the X design (the browser's pop-ups never open) | v1.0.30 | [`fba64d8`](https://github.com/jerrin-v/x-cashflow/commit/fba64d8aa8a77fbcf17b3c08076702772fa2b486) |
+| Sun 13 Dec 2026, 5:02:13 PM UAE<br><sub>Sun 13 Dec 2026, 1:02:13 PM UTC</sub> | pop-ups close only from their buttons; edit shows bills with remove and add; Cancel returns to the payment page | v1.0.37 | [`b16ab8a`](https://github.com/jerrin-v/x-cashflow/commit/b16ab8a7aacf539d112bc63771a8e01bbaee39e1) |
+| Sun 13 Dec 2026, 4:53:42 PM UAE<br><sub>Sun 13 Dec 2026, 12:53:42 PM UTC</sub> | main action buttons 200px wide on desktop and tablet | v1.0.36 | [`c149cba`](https://github.com/jerrin-v/x-cashflow/commit/c149cbab2ec7ffc3279265565c736aeebc920c40) |
+| Sun 13 Dec 2026, 4:49:56 PM UAE<br><sub>Sun 13 Dec 2026, 12:49:56 PM UTC</sub> | project switcher pill 36px tall on desktop | v1.0.35 | [`c092484`](https://github.com/jerrin-v/x-cashflow/commit/c092484c4757a93095a960b10d19b72acc6876c4) |
 <!-- latest-updates:end -->
 
 ## Open it
