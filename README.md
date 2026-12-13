@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
-| Sun 13 Dec 2026, 5:27:13 PM UAE<br><sub>Sun 13 Dec 2026, 1:27:13 PM UTC</sub> | even 14px spacing in the payment form (amount hint inside the field) | v1.0.39 | [`de87ade`](https://github.com/jerrin-v/x-cashflow/commit/de87ade915800cf0f5d8fbe14cc48ca09f95db87) |
-| Sun 13 Dec 2026, 5:19:45 PM UAE<br><sub>Sun 13 Dec 2026, 1:19:45 PM UTC</sub> | full option text in dropdowns; month and year lists in the calendar; Paid by you tick box with a Paid by name | v1.0.38 | [`499250c`](https://github.com/jerrin-v/x-cashflow/commit/499250ca5afe654805b640008285ab3cd1817633) |
-| Sun 13 Dec 2026, 5:02:13 PM UAE<br><sub>Sun 13 Dec 2026, 1:02:13 PM UTC</sub> | pop-ups close only from their buttons; edit shows bills with remove and add; Cancel returns to the payment page | v1.0.37 | [`b16ab8a`](https://github.com/jerrin-v/x-cashflow/commit/b16ab8a7aacf539d112bc63771a8e01bbaee39e1) |
+| Sun 13 Dec 2026, 6:39:08 PM UAE<br><sub>Sun 13 Dec 2026, 2:39:08 PM UTC</sub> | no starter-list line under Project type | v1.0.44 | [`c29df6d`](https://github.com/jerrin-v/x-cashflow/commit/c29df6d69dedd20d94b23916841ffc615779315e) |
+| Sun 13 Dec 2026, 6:33:57 PM UAE<br><sub>Sun 13 Dec 2026, 2:33:57 PM UTC</sub> | currency per project beside the total budget; Project type under Name | v1.0.43 | [`1860416`](https://github.com/jerrin-v/x-cashflow/commit/1860416c16b0d0014ed46896c7572dbe26552036) |
+| Sun 13 Dec 2026, 6:30:08 PM UAE<br><sub>Sun 13 Dec 2026, 2:30:08 PM UTC</sub> | Other is always in the stage / category dropdown | v1.0.42 | [`e05f20b`](https://github.com/jerrin-v/x-cashflow/commit/e05f20b9ffdd8b2b06c29fd56c09db581793e0bb) |
 <!-- latest-updates:end -->
 
 ## Open it
