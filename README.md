@@ -12,6 +12,7 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 13 Dec 2026, 2:38:44 PM UAE<br><sub>Sun 13 Dec 2026, 10:38:44 AM UTC</sub> | phone and tablet build on the X-Jobs rules (bottom tab bar, card rows, full-page dialogs); confirmation PDF download; row dot menu; archive; projects; floating add; favicon; corrected numbering | v1.1.7 | [`2e71bb3`](https://github.com/jerrin-v/x-cashflow/commit/2e71bb33d8ae9fe1c3b1161a8964b7d5561fe95a) |
 | Sun 13 Dec 2026, 12:31:36 PM UAE<br><sub>Sun 13 Dec 2026, 8:31:36 AM UTC</sub> | first sealed build — Appwrite sign-in, payments with bills, budget, website and preview | v1.1.0 | [`96d849b`](https://github.com/jerrin-v/x-cashflow/commit/96d849b74206931eba31c2b4d0d0583049b29ab9) |
 <!-- latest-updates:end -->
 
