@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 13 Dec 2026, 5:19:45 PM UAE<br><sub>Sun 13 Dec 2026, 1:19:45 PM UTC</sub> | full option text in dropdowns; month and year lists in the calendar; Paid by you tick box with a Paid by name | v1.0.38 | [`499250c`](https://github.com/jerrin-v/x-cashflow/commit/499250ca5afe654805b640008285ab3cd1817633) |
 | Sun 13 Dec 2026, 5:02:13 PM UAE<br><sub>Sun 13 Dec 2026, 1:02:13 PM UTC</sub> | pop-ups close only from their buttons; edit shows bills with remove and add; Cancel returns to the payment page | v1.0.37 | [`b16ab8a`](https://github.com/jerrin-v/x-cashflow/commit/b16ab8a7aacf539d112bc63771a8e01bbaee39e1) |
 | Sun 13 Dec 2026, 4:53:42 PM UAE<br><sub>Sun 13 Dec 2026, 12:53:42 PM UTC</sub> | main action buttons 200px wide on desktop and tablet | v1.0.36 | [`c149cba`](https://github.com/jerrin-v/x-cashflow/commit/c149cbab2ec7ffc3279265565c736aeebc920c40) |
-| Sun 13 Dec 2026, 4:49:56 PM UAE<br><sub>Sun 13 Dec 2026, 12:49:56 PM UTC</sub> | project switcher pill 36px tall on desktop | v1.0.35 | [`c092484`](https://github.com/jerrin-v/x-cashflow/commit/c092484c4757a93095a960b10d19b72acc6876c4) |
 <!-- latest-updates:end -->
 
 ## Open it
