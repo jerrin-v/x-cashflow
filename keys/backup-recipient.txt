@@ -1,0 +1,3 @@
+# X CashFlow backup public key (age). Sealing needs only this file.
+# The private key is Jerrin's, kept outside this repo (and as the SITE_BACKUP_KEY repository secret).
+age107twv8xzmuysjhc2s4s8939p6gzta2sllg22c75tf8rfyyf2actqg4mzez
