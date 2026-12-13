@@ -1,1 +1,1 @@
-app: X CashFlow v1.0.42 · packed 2026-12-13T14:30:08Z
+app: X CashFlow v1.0.43 · packed 2026-12-13T14:33:57Z
