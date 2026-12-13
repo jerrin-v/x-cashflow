@@ -18,7 +18,7 @@ no database, table or bucket names, no sign-in details, no secret names, no pers
 ## Rules
 - Push to GitHub only when Jerrin's message says "Push" ("Push it", "Let's push" count).
 - Every app update raises the version by 1 in the last place (`version` in `package.json` and `VERSION` in
-  the app); after x.y.9 comes x.(y+1).0 — 1.0.8, 1.0.9, 1.1.0, 1.1.1 ….
+  the app); the last place runs to 99, then x.(y+1).0 — 1.0.9, 1.0.10, … 1.0.99, 1.1.0.
 - Never commit an opened app file, a key or a password. `.gitignore` blocks the opened app's paths and `*key*.txt`.
 - README: short, in the style of his other repos, no pictures, no feature details, no security details.
   The table lists only versions Jerrin pushed himself.
