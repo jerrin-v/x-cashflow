@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 13 Dec 2026, 7:39:18 PM UAE<br><sub>Sun 13 Dec 2026, 3:39:18 PM UTC</sub> | receipts in the project's currency; converted amounts keep 2 decimals | v1.0.51 | [`5470dd4`](https://github.com/jerrin-v/x-cashflow/commit/5470dd40ccd8e1d0b81ace88d584e7043c0e93f2) |
 | Sun 13 Dec 2026, 7:14:43 PM UAE<br><sub>Sun 13 Dec 2026, 3:14:43 PM UTC</sub> | Connected dot no longer clipped | v1.0.50 | [`4a7b262`](https://github.com/jerrin-v/x-cashflow/commit/4a7b262d62da7636a5f5047cb760717bced34d6b) |
 | Sun 13 Dec 2026, 7:09:22 PM UAE<br><sub>Sun 13 Dec 2026, 3:09:22 PM UTC</sub> | currency rate reads the natural way round, built-in rates offline, reversed-rate guard | v1.0.49 | [`c44ae5f`](https://github.com/jerrin-v/x-cashflow/commit/c44ae5f8e38d90113ce4373f97ae4de3f9527fff) |
-| Sun 13 Dec 2026, 7:00:56 PM UAE<br><sub>Sun 13 Dec 2026, 3:00:56 PM UTC</sub> | Edit this project in the header menu | v1.0.48 | [`c1fa7a5`](https://github.com/jerrin-v/x-cashflow/commit/c1fa7a5c4111e29e559b165e5e7eeeb0f3dfadb0) |
 <!-- latest-updates:end -->
 
 ## Open it
