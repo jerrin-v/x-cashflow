@@ -33,9 +33,15 @@ def renumber(v):  # 29 Nov 2026: the last place runs 0-99, so v1.0.100-v1.0.116 
     return f'v{a}.{b + c // 100}.{c % 100}'
 
 
+# 13 Dec 2026: X CashFlow was renumbered (the last place runs to 99). Two builds were pushed under the old
+# labels; the table shows their real numbers. Keyed by commit, so nothing else is touched.
+RELABEL = {'96d849b': 'v1.0.0', '2e71bb3': 'v1.0.17'}
+
+
 def version_at(sha):  # the backup's BUILD.txt ("app: X CashFlow v1.0.1 · packed ...")
     try:
         m = re.search(r'X CashFlow (v\d+(?:\.\d+)+)', git('show', f'{sha}:backup/BUILD.txt'))
+        if sha[:7] in RELABEL: return RELABEL[sha[:7]]
         if m: return renumber(m.group(1))
     except subprocess.CalledProcessError: pass
     return ''
