@@ -10,6 +10,9 @@ measures the spending against the budget, stage by stage.
 The last 3 updates pushed here, newest first.
 
 <!-- latest-updates:start -->
+| Updated | Change | Version | Commit |
+| --- | --- | --- | --- |
+| Sun 13 Dec 2026, 12:31:36 PM UAE<br><sub>Sun 13 Dec 2026, 8:31:36 AM UTC</sub> | first sealed build — Appwrite sign-in, payments with bills, budget, website and preview | v1.1.0 | [`96d849b`](https://github.com/jerrin-v/x-cashflow/commit/96d849b74206931eba31c2b4d0d0583049b29ab9) |
 <!-- latest-updates:end -->
 
 ## Open it
