@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Wed 16 Dec 2026, 4:08:18 PM UAE<br><sub>Wed 16 Dec 2026, 12:08:18 PM UTC</sub> | Profile tidy, 40px Settings inputs, 14px input text | v1.0.79 | [`52a3e87`](https://github.com/jerrin-v/x-cashflow/commit/52a3e8717a61acbae6ef0ae2bb29ed4db7d4b289) |
+| Wed 16 Dec 2026, 4:04:06 PM UAE<br><sub>Wed 16 Dec 2026, 12:04:06 PM UTC</sub> | theme on Appearance, no Dark theme card on phones | v1.0.78 | [`3750320`](https://github.com/jerrin-v/x-cashflow/commit/37503204705cb85096eb16b7dee3fa00df99aaf3) |
 | Wed 16 Dec 2026, 3:06:17 PM UAE<br><sub>Wed 16 Dec 2026, 11:06:17 AM UTC</sub> | solid green / yellow Last backup box | v1.0.77 | [`8e3a10d`](https://github.com/jerrin-v/x-cashflow/commit/8e3a10d3923792be68cb22eaac462e423d6a9c16) |
-| Wed 16 Dec 2026, 3:04:40 PM UAE<br><sub>Wed 16 Dec 2026, 11:04:40 AM UTC</sub> | green / yellow Last backup box | v1.0.76 | [`1e8b7c5`](https://github.com/jerrin-v/x-cashflow/commit/1e8b7c5456aef4b6ec8092d3cd7096ad365d6ffa) |
-| Wed 16 Dec 2026, 3:01:53 PM UAE<br><sub>Wed 16 Dec 2026, 11:01:53 AM UTC</sub> | Last backup card on phones | v1.0.75 | [`72b7db2`](https://github.com/jerrin-v/x-cashflow/commit/72b7db257544e94a1469c21e29f309a67dce6ce9) |
 <!-- latest-updates:end -->
 
 ## Open it
