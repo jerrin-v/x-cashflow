@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
-| Wed 16 Dec 2026, 12:05:54 PM UAE<br><sub>Wed 16 Dec 2026, 8:05:54 AM UTC</sub> | Add payment at the right end of the toolbar | v1.0.67 | [`aae8d71`](https://github.com/jerrin-v/x-cashflow/commit/aae8d71e908df8c82598d3f94f0655dae995c81d) |
-| Wed 16 Dec 2026, 11:58:07 AM UAE<br><sub>Wed 16 Dec 2026, 7:58:07 AM UTC</sub> | sort arrows on Home's table too, and clearer | v1.0.66 | [`14f3839`](https://github.com/jerrin-v/x-cashflow/commit/14f38398d0ff0ec69b999c639105c3846dd208fb) |
-| Wed 16 Dec 2026, 11:47:23 AM UAE<br><sub>Wed 16 Dec 2026, 7:47:23 AM UTC</sub> | Archive page, view switch everywhere, sortable list headers, cards without buttons, menus close outside | v1.0.65 | [`fa30e23`](https://github.com/jerrin-v/x-cashflow/commit/fa30e23514785f0e28418493136b0ffed1e97d69) |
+| Wed 16 Dec 2026, 1:04:00 PM UAE<br><sub>Wed 16 Dec 2026, 9:04:00 AM UTC</sub> | tick box outline as X-Jobs | v1.0.71 | [`92a6cbc`](https://github.com/jerrin-v/x-cashflow/commit/92a6cbc37bde74d6e39b184ca8ca2aa117784c6f) |
+| Wed 16 Dec 2026, 12:52:14 PM UAE<br><sub>Wed 16 Dec 2026, 8:52:14 AM UTC</sub> | X-Jobs tick boxes, one Trash button, Move to Trash dialog spacing | v1.0.70 | [`71b74c1`](https://github.com/jerrin-v/x-cashflow/commit/71b74c176fa2eae462bdce38d90a5a4eb9b4e94c) |
+| Wed 16 Dec 2026, 12:36:46 PM UAE<br><sub>Wed 16 Dec 2026, 8:36:46 AM UTC</sub> | Trash replaces Archive; delete asks why, then permanent delete or empty trash | v1.0.69 | [`302c280`](https://github.com/jerrin-v/x-cashflow/commit/302c28032f69d1a4bf5f757b944f1e90acd1a4e5) |
 <!-- latest-updates:end -->
 
 ## Open it
