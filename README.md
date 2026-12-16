@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
-| Wed 16 Dec 2026, 9:52:39 AM UAE<br><sub>Wed 16 Dec 2026, 5:52:39 AM UTC</sub> | Home cards no longer show on other pages on phones | v1.0.59 | [`49bb4f6`](https://github.com/jerrin-v/x-cashflow/commit/49bb4f6cdc90d5dae0b31429a8b249a7ed7b9dde) |
-| Wed 16 Dec 2026, 9:46:36 AM UAE<br><sub>Wed 16 Dec 2026, 5:46:36 AM UTC</sub> | full audit (paging fix, faster long lists, CSS clean-up, tokens, accessibility, CSP) | v1.0.58 | [`b15a497`](https://github.com/jerrin-v/x-cashflow/commit/b15a497a329877af84c7cbba5f586a099675ddeb) |
-| Wed 16 Dec 2026, 8:51:46 AM UAE<br><sub>Wed 16 Dec 2026, 4:51:46 AM UTC</sub> | save icon first in the payments table | v1.0.57 | [`014b0fb`](https://github.com/jerrin-v/x-cashflow/commit/014b0fb69d0985cc56f4e899e7fb3cccaa22d644) |
+| Wed 16 Dec 2026, 10:58:33 AM UAE<br><sub>Wed 16 Dec 2026, 6:58:33 AM UTC</sub> | one primary-action width rule for every button, all devices | v1.0.63 | [`cb6f707`](https://github.com/jerrin-v/x-cashflow/commit/cb6f70754072a73167d69d7a4a04b8fbfe312709) |
+| Wed 16 Dec 2026, 10:44:13 AM UAE<br><sub>Wed 16 Dec 2026, 6:44:13 AM UTC</sub> | Backup & Restore (.xcf), last-backup time, 21-day reminder | v1.0.62 | [`ae83f25`](https://github.com/jerrin-v/x-cashflow/commit/ae83f25b32de8321a7bebc27ced50c6bf166e14e) |
+| Wed 16 Dec 2026, 10:11:16 AM UAE<br><sub>Wed 16 Dec 2026, 6:11:16 AM UTC</sub> | scrollbars stay inside their containers | v1.0.61 | [`d10e273`](https://github.com/jerrin-v/x-cashflow/commit/d10e273bf5e118451eeee9b9669561a931fc0422) |
 <!-- latest-updates:end -->
 
 ## Open it
