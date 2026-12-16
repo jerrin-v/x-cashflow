@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
-| Wed 16 Dec 2026, 2:46:23 PM UAE<br><sub>Wed 16 Dec 2026, 10:46:23 AM UTC</sub> | one hero card padding on every page | v1.0.74 | [`0548341`](https://github.com/jerrin-v/x-cashflow/commit/054834157e2e946b29c3ed6d32fd24219e5fe8a9) |
-| Wed 16 Dec 2026, 1:21:03 PM UAE<br><sub>Wed 16 Dec 2026, 9:21:03 AM UTC</sub> | one Edit on the payment page | v1.0.73 | [`b0c4333`](https://github.com/jerrin-v/x-cashflow/commit/b0c433394d1280cdf1ea9e0f094e49fd87f36893) |
-| Wed 16 Dec 2026, 1:10:25 PM UAE<br><sub>Wed 16 Dec 2026, 9:10:25 AM UTC</sub> | view switch at the right end; round trash button on phones | v1.0.72 | [`f9d4365`](https://github.com/jerrin-v/x-cashflow/commit/f9d43655c242e83afae81ff34171ac27f604b9d1) |
+| Wed 16 Dec 2026, 3:06:17 PM UAE<br><sub>Wed 16 Dec 2026, 11:06:17 AM UTC</sub> | solid green / yellow Last backup box | v1.0.77 | [`8e3a10d`](https://github.com/jerrin-v/x-cashflow/commit/8e3a10d3923792be68cb22eaac462e423d6a9c16) |
+| Wed 16 Dec 2026, 3:04:40 PM UAE<br><sub>Wed 16 Dec 2026, 11:04:40 AM UTC</sub> | green / yellow Last backup box | v1.0.76 | [`1e8b7c5`](https://github.com/jerrin-v/x-cashflow/commit/1e8b7c5456aef4b6ec8092d3cd7096ad365d6ffa) |
+| Wed 16 Dec 2026, 3:01:53 PM UAE<br><sub>Wed 16 Dec 2026, 11:01:53 AM UTC</sub> | Last backup card on phones | v1.0.75 | [`72b7db2`](https://github.com/jerrin-v/x-cashflow/commit/72b7db257544e94a1469c21e29f309a67dce6ce9) |
 <!-- latest-updates:end -->
 
 ## Open it
