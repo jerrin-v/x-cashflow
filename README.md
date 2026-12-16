@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
-| Wed 16 Dec 2026, 10:58:33 AM UAE<br><sub>Wed 16 Dec 2026, 6:58:33 AM UTC</sub> | one primary-action width rule for every button, all devices | v1.0.63 | [`cb6f707`](https://github.com/jerrin-v/x-cashflow/commit/cb6f70754072a73167d69d7a4a04b8fbfe312709) |
-| Wed 16 Dec 2026, 10:44:13 AM UAE<br><sub>Wed 16 Dec 2026, 6:44:13 AM UTC</sub> | Backup & Restore (.xcf), last-backup time, 21-day reminder | v1.0.62 | [`ae83f25`](https://github.com/jerrin-v/x-cashflow/commit/ae83f25b32de8321a7bebc27ced50c6bf166e14e) |
-| Wed 16 Dec 2026, 10:11:16 AM UAE<br><sub>Wed 16 Dec 2026, 6:11:16 AM UTC</sub> | scrollbars stay inside their containers | v1.0.61 | [`d10e273`](https://github.com/jerrin-v/x-cashflow/commit/d10e273bf5e118451eeee9b9669561a931fc0422) |
+| Wed 16 Dec 2026, 12:05:54 PM UAE<br><sub>Wed 16 Dec 2026, 8:05:54 AM UTC</sub> | Add payment at the right end of the toolbar | v1.0.67 | [`aae8d71`](https://github.com/jerrin-v/x-cashflow/commit/aae8d71e908df8c82598d3f94f0655dae995c81d) |
+| Wed 16 Dec 2026, 11:58:07 AM UAE<br><sub>Wed 16 Dec 2026, 7:58:07 AM UTC</sub> | sort arrows on Home's table too, and clearer | v1.0.66 | [`14f3839`](https://github.com/jerrin-v/x-cashflow/commit/14f38398d0ff0ec69b999c639105c3846dd208fb) |
+| Wed 16 Dec 2026, 11:47:23 AM UAE<br><sub>Wed 16 Dec 2026, 7:47:23 AM UTC</sub> | Archive page, view switch everywhere, sortable list headers, cards without buttons, menus close outside | v1.0.65 | [`fa30e23`](https://github.com/jerrin-v/x-cashflow/commit/fa30e23514785f0e28418493136b0ffed1e97d69) |
 <!-- latest-updates:end -->
 
 ## Open it
