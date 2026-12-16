@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Wed 16 Dec 2026, 2:46:23 PM UAE<br><sub>Wed 16 Dec 2026, 10:46:23 AM UTC</sub> | one hero card padding on every page | v1.0.74 | [`0548341`](https://github.com/jerrin-v/x-cashflow/commit/054834157e2e946b29c3ed6d32fd24219e5fe8a9) |
 | Wed 16 Dec 2026, 1:21:03 PM UAE<br><sub>Wed 16 Dec 2026, 9:21:03 AM UTC</sub> | one Edit on the payment page | v1.0.73 | [`b0c4333`](https://github.com/jerrin-v/x-cashflow/commit/b0c433394d1280cdf1ea9e0f094e49fd87f36893) |
 | Wed 16 Dec 2026, 1:10:25 PM UAE<br><sub>Wed 16 Dec 2026, 9:10:25 AM UTC</sub> | view switch at the right end; round trash button on phones | v1.0.72 | [`f9d4365`](https://github.com/jerrin-v/x-cashflow/commit/f9d43655c242e83afae81ff34171ac27f604b9d1) |
-| Wed 16 Dec 2026, 1:04:00 PM UAE<br><sub>Wed 16 Dec 2026, 9:04:00 AM UTC</sub> | tick box outline as X-Jobs | v1.0.71 | [`92a6cbc`](https://github.com/jerrin-v/x-cashflow/commit/92a6cbc37bde74d6e39b184ca8ca2aa117784c6f) |
 <!-- latest-updates:end -->
 
 ## Open it
