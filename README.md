@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
-| Wed 16 Dec 2026, 4:08:18 PM UAE<br><sub>Wed 16 Dec 2026, 12:08:18 PM UTC</sub> | Profile tidy, 40px Settings inputs, 14px input text | v1.0.79 | [`52a3e87`](https://github.com/jerrin-v/x-cashflow/commit/52a3e8717a61acbae6ef0ae2bb29ed4db7d4b289) |
-| Wed 16 Dec 2026, 4:04:06 PM UAE<br><sub>Wed 16 Dec 2026, 12:04:06 PM UTC</sub> | theme on Appearance, no Dark theme card on phones | v1.0.78 | [`3750320`](https://github.com/jerrin-v/x-cashflow/commit/37503204705cb85096eb16b7dee3fa00df99aaf3) |
-| Wed 16 Dec 2026, 3:06:17 PM UAE<br><sub>Wed 16 Dec 2026, 11:06:17 AM UTC</sub> | solid green / yellow Last backup box | v1.0.77 | [`8e3a10d`](https://github.com/jerrin-v/x-cashflow/commit/8e3a10d3923792be68cb22eaac462e423d6a9c16) |
+| Thu 17 Dec 2026, 11:58:27 AM UAE<br><sub>Thu 17 Dec 2026, 7:58:27 AM UTC</sub> | floating + always shown again | v1.0.83 | [`5d285ac`](https://github.com/jerrin-v/x-cashflow/commit/5d285acc69fab78d915127d79a330bd4f911f8bb) |
+| Thu 17 Dec 2026, 11:55:30 AM UAE<br><sub>Thu 17 Dec 2026, 7:55:30 AM UTC</sub> | smooth scrolling, system page scrollbar, + fades before the footer | v1.0.82 | [`2c06ef2`](https://github.com/jerrin-v/x-cashflow/commit/2c06ef2cebb25318ffaede6adf812aa172c5e0fb) |
+| Thu 17 Dec 2026, 11:39:40 AM UAE<br><sub>Thu 17 Dec 2026, 7:39:40 AM UTC</sub> | + fades out at the footer | v1.0.81 | [`07937b0`](https://github.com/jerrin-v/x-cashflow/commit/07937b0feee5c9ce4c57bde990015ee630710f84) |
 <!-- latest-updates:end -->
 
 ## Open it
