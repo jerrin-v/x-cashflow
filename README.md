@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Thu 17 Dec 2026, 1:03:28 PM UAE<br><sub>Thu 17 Dec 2026, 9:03:28 AM UTC</sub> | footer stays at the bottom in Edit | v1.0.88 | [`071db83`](https://github.com/jerrin-v/x-cashflow/commit/071db83cd59baaf859b0cac7573489069affc9d9) |
+| Thu 17 Dec 2026, 12:56:34 PM UAE<br><sub>Thu 17 Dec 2026, 8:56:34 AM UTC</sub> | no empty first column in Trash | v1.0.87 | [`c9a9e88`](https://github.com/jerrin-v/x-cashflow/commit/c9a9e88c13075ceddac5a3e61d47cfc6832fe05d) |
 | Thu 17 Dec 2026, 12:46:21 PM UAE<br><sub>Thu 17 Dec 2026, 8:46:21 AM UTC</sub> | Edit mode and Undo for deleting, as in X-Jobs v1.3.34 | v1.0.86 | [`3a2ec5e`](https://github.com/jerrin-v/x-cashflow/commit/3a2ec5ed294b7b9ab75ca72b17cd6cb7693ec2ec) |
-| Thu 17 Dec 2026, 12:23:58 PM UAE<br><sub>Thu 17 Dec 2026, 8:23:58 AM UTC</sub> | tighter Budget stage rows on phones | v1.0.85 | [`6687cc4`](https://github.com/jerrin-v/x-cashflow/commit/6687cc4314408881963d25c9e5db3cae69a87128) |
-| Thu 17 Dec 2026, 12:21:18 PM UAE<br><sub>Thu 17 Dec 2026, 8:21:18 AM UTC</sub> | drag to scroll sideways with a mouse | v1.0.84 | [`0fea98b`](https://github.com/jerrin-v/x-cashflow/commit/0fea98b5747ea929509c2f0e6dd26f20933d092c) |
 <!-- latest-updates:end -->
 
 ## Open it
