@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 18 Dec 2026, 1:32:58 PM UAE<br><sub>Fri 18 Dec 2026, 9:32:58 AM UTC</sub> | payment details redesign, toast always on top | v1.0.92 | [`ab11c5e`](https://github.com/jerrin-v/x-cashflow/commit/ab11c5ee1e636d3caa5243d997ae906f42a8ae5d) |
 | Fri 18 Dec 2026, 1:17:30 PM UAE<br><sub>Fri 18 Dec 2026, 9:17:30 AM UTC</sub> | time zone on the receipt PDF | v1.0.91 | [`16a01ab`](https://github.com/jerrin-v/x-cashflow/commit/16a01abeb9af12da2fbdca1ceef6c2e56739a22a) |
 | Fri 18 Dec 2026, 1:08:09 PM UAE<br><sub>Fri 18 Dec 2026, 9:08:09 AM UTC</sub> | popups at most 80% of the screen height | v1.0.90 | [`b9c366f`](https://github.com/jerrin-v/x-cashflow/commit/b9c366fd45c6137d1b686889e368b1483ddfc538) |
-| Fri 18 Dec 2026, 1:05:09 PM UAE<br><sub>Fri 18 Dec 2026, 9:05:09 AM UTC</sub> | details for each payment method | v1.0.89 | [`eda8ee7`](https://github.com/jerrin-v/x-cashflow/commit/eda8ee7dd163888aea467e6943b70e3448e7000e) |
 <!-- latest-updates:end -->
 
 ## Open it
