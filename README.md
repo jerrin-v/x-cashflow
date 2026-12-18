@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 18 Dec 2026, 3:17:22 PM UAE<br><sub>Fri 18 Dec 2026, 11:17:22 AM UTC</sub> | settings fields under their headings | v1.1.1 | [`8e8969a`](https://github.com/jerrin-v/x-cashflow/commit/8e8969ad9784328d059bca96395f43741096a94e) |
+| Fri 18 Dec 2026, 3:15:59 PM UAE<br><sub>Fri 18 Dec 2026, 11:15:59 AM UTC</sub> | correct wording when not connected | v1.1.0 | [`614e5aa`](https://github.com/jerrin-v/x-cashflow/commit/614e5aa41c0f5c9fd697d924411158e2a24b0185) |
 | Fri 18 Dec 2026, 3:01:19 PM UAE<br><sub>Fri 18 Dec 2026, 11:01:19 AM UTC</sub> | toast text shows again | v1.0.99 | [`5a16c91`](https://github.com/jerrin-v/x-cashflow/commit/5a16c9119a3a2acdfa03de3d0681a7c5cbd3877f) |
-| Fri 18 Dec 2026, 2:55:24 PM UAE<br><sub>Fri 18 Dec 2026, 10:55:24 AM UTC</sub> | receipt with or without bills | v1.0.98 | [`64894c5`](https://github.com/jerrin-v/x-cashflow/commit/64894c5703c4d4abe399bec0d4587703d38b95ca) |
-| Fri 18 Dec 2026, 2:20:07 PM UAE<br><sub>Fri 18 Dec 2026, 10:20:07 AM UTC</sub> | bill photos in the receipt PDF | v1.0.97 | [`d626d02`](https://github.com/jerrin-v/x-cashflow/commit/d626d025d34210aa72659af1813e9512d7d268b2) |
 <!-- latest-updates:end -->
 
 ## Open it
