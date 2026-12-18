@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 18 Dec 2026, 1:08:09 PM UAE<br><sub>Fri 18 Dec 2026, 9:08:09 AM UTC</sub> | popups at most 80% of the screen height | v1.0.90 | [`b9c366f`](https://github.com/jerrin-v/x-cashflow/commit/b9c366fd45c6137d1b686889e368b1483ddfc538) |
+| Fri 18 Dec 2026, 1:05:09 PM UAE<br><sub>Fri 18 Dec 2026, 9:05:09 AM UTC</sub> | details for each payment method | v1.0.89 | [`eda8ee7`](https://github.com/jerrin-v/x-cashflow/commit/eda8ee7dd163888aea467e6943b70e3448e7000e) |
 | Thu 17 Dec 2026, 1:03:28 PM UAE<br><sub>Thu 17 Dec 2026, 9:03:28 AM UTC</sub> | footer stays at the bottom in Edit | v1.0.88 | [`071db83`](https://github.com/jerrin-v/x-cashflow/commit/071db83cd59baaf859b0cac7573489069affc9d9) |
-| Thu 17 Dec 2026, 12:56:34 PM UAE<br><sub>Thu 17 Dec 2026, 8:56:34 AM UTC</sub> | no empty first column in Trash | v1.0.87 | [`c9a9e88`](https://github.com/jerrin-v/x-cashflow/commit/c9a9e88c13075ceddac5a3e61d47cfc6832fe05d) |
-| Thu 17 Dec 2026, 12:46:21 PM UAE<br><sub>Thu 17 Dec 2026, 8:46:21 AM UTC</sub> | Edit mode and Undo for deleting, as in X-Jobs v1.3.34 | v1.0.86 | [`3a2ec5e`](https://github.com/jerrin-v/x-cashflow/commit/3a2ec5ed294b7b9ab75ca72b17cd6cb7693ec2ec) |
 <!-- latest-updates:end -->
 
 ## Open it
