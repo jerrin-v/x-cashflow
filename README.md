@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 18 Dec 2026, 1:57:44 PM UAE<br><sub>Fri 18 Dec 2026, 9:57:44 AM UTC</sub> | focus rings match the controls | v1.0.95 | [`c483f16`](https://github.com/jerrin-v/x-cashflow/commit/c483f16a02c0b63cd6b8d48cc2b0aeaa5c848b49) |
 | Fri 18 Dec 2026, 1:46:55 PM UAE<br><sub>Fri 18 Dec 2026, 9:46:55 AM UTC</sub> | fix staying signed in after the browser closes | v1.0.94 | [`5d9e28a`](https://github.com/jerrin-v/x-cashflow/commit/5d9e28a485985ae9a1f2fcde45f80ea303abfead) |
 | Fri 18 Dec 2026, 1:41:06 PM UAE<br><sub>Fri 18 Dec 2026, 9:41:06 AM UTC</sub> | sign-in page says why you were signed out | v1.0.93 | [`1108f7d`](https://github.com/jerrin-v/x-cashflow/commit/1108f7d42e933f0831e2fdd086ed01d64db840bf) |
-| Fri 18 Dec 2026, 1:32:58 PM UAE<br><sub>Fri 18 Dec 2026, 9:32:58 AM UTC</sub> | payment details redesign, toast always on top | v1.0.92 | [`ab11c5e`](https://github.com/jerrin-v/x-cashflow/commit/ab11c5ee1e636d3caa5243d997ae906f42a8ae5d) |
 <!-- latest-updates:end -->
 
 ## Open it
