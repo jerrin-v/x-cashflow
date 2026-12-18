@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
-| Fri 18 Dec 2026, 1:57:44 PM UAE<br><sub>Fri 18 Dec 2026, 9:57:44 AM UTC</sub> | focus rings match the controls | v1.0.95 | [`c483f16`](https://github.com/jerrin-v/x-cashflow/commit/c483f16a02c0b63cd6b8d48cc2b0aeaa5c848b49) |
-| Fri 18 Dec 2026, 1:46:55 PM UAE<br><sub>Fri 18 Dec 2026, 9:46:55 AM UTC</sub> | fix staying signed in after the browser closes | v1.0.94 | [`5d9e28a`](https://github.com/jerrin-v/x-cashflow/commit/5d9e28a485985ae9a1f2fcde45f80ea303abfead) |
-| Fri 18 Dec 2026, 1:41:06 PM UAE<br><sub>Fri 18 Dec 2026, 9:41:06 AM UTC</sub> | sign-in page says why you were signed out | v1.0.93 | [`1108f7d`](https://github.com/jerrin-v/x-cashflow/commit/1108f7d42e933f0831e2fdd086ed01d64db840bf) |
+| Fri 18 Dec 2026, 3:01:19 PM UAE<br><sub>Fri 18 Dec 2026, 11:01:19 AM UTC</sub> | toast text shows again | v1.0.99 | [`5a16c91`](https://github.com/jerrin-v/x-cashflow/commit/5a16c9119a3a2acdfa03de3d0681a7c5cbd3877f) |
+| Fri 18 Dec 2026, 2:55:24 PM UAE<br><sub>Fri 18 Dec 2026, 10:55:24 AM UTC</sub> | receipt with or without bills | v1.0.98 | [`64894c5`](https://github.com/jerrin-v/x-cashflow/commit/64894c5703c4d4abe399bec0d4587703d38b95ca) |
+| Fri 18 Dec 2026, 2:20:07 PM UAE<br><sub>Fri 18 Dec 2026, 10:20:07 AM UTC</sub> | bill photos in the receipt PDF | v1.0.97 | [`d626d02`](https://github.com/jerrin-v/x-cashflow/commit/d626d025d34210aa72659af1813e9512d7d268b2) |
 <!-- latest-updates:end -->
 
 ## Open it
