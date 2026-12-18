@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 18 Dec 2026, 9:54:39 PM UAE<br><sub>Fri 18 Dec 2026, 5:54:39 PM UTC</sub> | smaller sign-in heading | v1.1.2 | [`b808a6e`](https://github.com/jerrin-v/x-cashflow/commit/b808a6eef28a69983e4b61a1bbf7d16a13f2b345) |
 | Fri 18 Dec 2026, 3:17:22 PM UAE<br><sub>Fri 18 Dec 2026, 11:17:22 AM UTC</sub> | settings fields under their headings | v1.1.1 | [`8e8969a`](https://github.com/jerrin-v/x-cashflow/commit/8e8969ad9784328d059bca96395f43741096a94e) |
 | Fri 18 Dec 2026, 3:15:59 PM UAE<br><sub>Fri 18 Dec 2026, 11:15:59 AM UTC</sub> | correct wording when not connected | v1.1.0 | [`614e5aa`](https://github.com/jerrin-v/x-cashflow/commit/614e5aa41c0f5c9fd697d924411158e2a24b0185) |
-| Fri 18 Dec 2026, 3:01:19 PM UAE<br><sub>Fri 18 Dec 2026, 11:01:19 AM UTC</sub> | toast text shows again | v1.0.99 | [`5a16c91`](https://github.com/jerrin-v/x-cashflow/commit/5a16c9119a3a2acdfa03de3d0681a7c5cbd3877f) |
 <!-- latest-updates:end -->
 
 ## Open it
