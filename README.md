@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 19 Dec 2026, 9:59:33 PM UAE<br><sub>Sat 19 Dec 2026, 5:59:33 PM UTC</sub> | App info redesign with Check for updates, sign-in details in Profile, two phone UI sizes | v1.1.16 | [`f7e87dd`](https://github.com/jerrin-v/x-cashflow/commit/f7e87ddc0c35cf46c0ac9a985b5111f56bb4dc5c) |
 | Sat 19 Dec 2026, 8:44:58 PM UAE<br><sub>Sat 19 Dec 2026, 4:44:58 PM UTC</sub> | Medium UI size on phones, Compact top fix, payment buttons scroll | v1.1.14 | [`fc3f3bd`](https://github.com/jerrin-v/x-cashflow/commit/fc3f3bd7032c60d703c57552f5c8f5464a425e7f) |
 | Sat 19 Dec 2026, 12:08:24 PM UAE<br><sub>Sat 19 Dec 2026, 8:08:24 AM UTC</sub> | bill thumbnails stay rounded squares on phones | v1.1.12 | [`3f5c1e7`](https://github.com/jerrin-v/x-cashflow/commit/3f5c1e7d14536ca20e5e91ef6196335e643d9586) |
-| Sat 19 Dec 2026, 11:22:29 AM UAE<br><sub>Sat 19 Dec 2026, 7:22:29 AM UTC</sub> | smaller type on phones, regular-weight titles | v1.1.11 | [`3c2840f`](https://github.com/jerrin-v/x-cashflow/commit/3c2840fddb88634b9d803151ef72e1919887d6f5) |
 <!-- latest-updates:end -->
 
 ## Open it
