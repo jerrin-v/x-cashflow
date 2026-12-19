@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 19 Dec 2026, 11:22:29 AM UAE<br><sub>Sat 19 Dec 2026, 7:22:29 AM UTC</sub> | smaller type on phones, regular-weight titles | v1.1.11 | [`3c2840f`](https://github.com/jerrin-v/x-cashflow/commit/3c2840fddb88634b9d803151ef72e1919887d6f5) |
 | Sat 19 Dec 2026, 10:38:57 AM UAE<br><sub>Sat 19 Dec 2026, 6:38:57 AM UTC</sub> | phone redesign, Faculty Glyphic, new splash and sign-in, Total card, receipt fixes | v1.1.9 | [`0907a89`](https://github.com/jerrin-v/x-cashflow/commit/0907a89bbaf49a1705a32505b7c5e552e4e106d5) |
 | Fri 18 Dec 2026, 9:54:39 PM UAE<br><sub>Fri 18 Dec 2026, 5:54:39 PM UTC</sub> | smaller sign-in heading | v1.1.2 | [`b808a6e`](https://github.com/jerrin-v/x-cashflow/commit/b808a6eef28a69983e4b61a1bbf7d16a13f2b345) |
-| Fri 18 Dec 2026, 3:17:22 PM UAE<br><sub>Fri 18 Dec 2026, 11:17:22 AM UTC</sub> | settings fields under their headings | v1.1.1 | [`8e8969a`](https://github.com/jerrin-v/x-cashflow/commit/8e8969ad9784328d059bca96395f43741096a94e) |
 <!-- latest-updates:end -->
 
 ## Open it
