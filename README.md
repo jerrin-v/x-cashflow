@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 19 Dec 2026, 10:38:57 AM UAE<br><sub>Sat 19 Dec 2026, 6:38:57 AM UTC</sub> | phone redesign, Faculty Glyphic, new splash and sign-in, Total card, receipt fixes | v1.1.9 | [`0907a89`](https://github.com/jerrin-v/x-cashflow/commit/0907a89bbaf49a1705a32505b7c5e552e4e106d5) |
 | Fri 18 Dec 2026, 9:54:39 PM UAE<br><sub>Fri 18 Dec 2026, 5:54:39 PM UTC</sub> | smaller sign-in heading | v1.1.2 | [`b808a6e`](https://github.com/jerrin-v/x-cashflow/commit/b808a6eef28a69983e4b61a1bbf7d16a13f2b345) |
 | Fri 18 Dec 2026, 3:17:22 PM UAE<br><sub>Fri 18 Dec 2026, 11:17:22 AM UTC</sub> | settings fields under their headings | v1.1.1 | [`8e8969a`](https://github.com/jerrin-v/x-cashflow/commit/8e8969ad9784328d059bca96395f43741096a94e) |
-| Fri 18 Dec 2026, 3:15:59 PM UAE<br><sub>Fri 18 Dec 2026, 11:15:59 AM UTC</sub> | correct wording when not connected | v1.1.0 | [`614e5aa`](https://github.com/jerrin-v/x-cashflow/commit/614e5aa41c0f5c9fd697d924411158e2a24b0185) |
 <!-- latest-updates:end -->
 
 ## Open it
