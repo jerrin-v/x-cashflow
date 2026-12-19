@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 19 Dec 2026, 11:07:23 PM UAE<br><sub>Sat 19 Dec 2026, 7:07:23 PM UTC</sub> | same space above and below the floating + on the phone | v1.1.19 | [`eb52f4f`](https://github.com/jerrin-v/x-cashflow/commit/eb52f4f008e563069e08fff05473855d5d127d13) |
 | Sat 19 Dec 2026, 11:04:22 PM UAE<br><sub>Sat 19 Dec 2026, 7:04:22 PM UTC</sub> | phone Home shortcuts below Recent with Budget, + on Home, full Profile name in the greeting, bolder titles and project switcher, line above Sign out | v1.1.18 | [`e3c02e0`](https://github.com/jerrin-v/x-cashflow/commit/e3c02e0c58089e4edbc1445bc0aa7f36aa254a88) |
 | Sat 19 Dec 2026, 10:21:12 PM UAE<br><sub>Sat 19 Dec 2026, 6:21:12 PM UTC</sub> | phone bottom bar icon on one even yellow, Add payment one weight bolder | v1.1.17 | [`bea94b2`](https://github.com/jerrin-v/x-cashflow/commit/bea94b2d1b1e237a7cdb4555ad1dbe194fb5b2b5) |
-| Sat 19 Dec 2026, 9:59:33 PM UAE<br><sub>Sat 19 Dec 2026, 5:59:33 PM UTC</sub> | App info redesign with Check for updates, sign-in details in Profile, two phone UI sizes | v1.1.16 | [`f7e87dd`](https://github.com/jerrin-v/x-cashflow/commit/f7e87ddc0c35cf46c0ac9a985b5111f56bb4dc5c) |
 <!-- latest-updates:end -->
 
 ## Open it
