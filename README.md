@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 25 Dec 2026, 9:40:22 AM UAE<br><sub>Fri 25 Dec 2026, 5:40:22 AM UTC</sub> | X Vault design revamp, phone Trash fix | v1.1.34 | [`1d3f900`](https://github.com/jerrin-v/x-cashflow/commit/1d3f900939358250f899a02e956f1a03cd3854af) |
 | Wed 23 Dec 2026, 7:03:47 PM UAE<br><sub>Wed 23 Dec 2026, 3:03:47 PM UTC</sub> | phone Saved and Trash in Settings | v1.1.33 | [`065a33f`](https://github.com/jerrin-v/x-cashflow/commit/065a33ff1d6122d2ec57bbee9d279fb1d4a33099) |
 | Wed 23 Dec 2026, 12:24:59 PM UAE<br><sub>Wed 23 Dec 2026, 8:24:59 AM UTC</sub> | Simple / Detailed as checkboxes | v1.1.32 | [`2df5ff9`](https://github.com/jerrin-v/x-cashflow/commit/2df5ff942b43db9d94c30afb5f5685218291759a) |
-| Wed 23 Dec 2026, 12:12:18 PM UAE<br><sub>Wed 23 Dec 2026, 8:12:18 AM UTC</sub> | Simple stage report, no budget in PDFs | v1.1.31 | [`8f32998`](https://github.com/jerrin-v/x-cashflow/commit/8f329981466e0359ba22142823a83e988ecc2898) |
 <!-- latest-updates:end -->
 
 ## Open it
