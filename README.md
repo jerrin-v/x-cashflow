@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
-| Fri 25 Dec 2026, 12:57:46 PM UAE<br><sub>Fri 25 Dec 2026, 8:57:46 AM UTC</sub> | profile picture, Devices page | v1.1.35 | [`0b1dd40`](https://github.com/jerrin-v/x-cashflow/commit/0b1dd406fa38e5afa8a09255d1381f68ee5370b9) |
-| Fri 25 Dec 2026, 9:40:22 AM UAE<br><sub>Fri 25 Dec 2026, 5:40:22 AM UTC</sub> | X Vault design revamp, phone Trash fix | v1.1.34 | [`1d3f900`](https://github.com/jerrin-v/x-cashflow/commit/1d3f900939358250f899a02e956f1a03cd3854af) |
-| Wed 23 Dec 2026, 7:03:47 PM UAE<br><sub>Wed 23 Dec 2026, 3:03:47 PM UTC</sub> | phone Saved and Trash in Settings | v1.1.33 | [`065a33f`](https://github.com/jerrin-v/x-cashflow/commit/065a33ff1d6122d2ec57bbee9d279fb1d4a33099) |
+| Sat 26 Dec 2026, 10:13:39 AM UAE<br><sub>Sat 26 Dec 2026, 6:13:39 AM UTC</sub> | loading card on start, shown at least 5 seconds | v1.1.37 | [`5c0b006`](https://github.com/jerrin-v/x-cashflow/commit/5c0b0066a9b1860f3d9d65b87b8884c9bd315dce) |
+| Fri 25 Dec 2026, 12:57:46 PM UAE<br><sub>Fri 25 Dec 2026, 8:57:46 AM UTC</sub> | profile picture, Devices page | v1.1.35 | [`06a2d11`](https://github.com/jerrin-v/x-cashflow/commit/06a2d1143eacab6e36982f0139a716efeb67e05f) |
+| Fri 25 Dec 2026, 9:40:22 AM UAE<br><sub>Fri 25 Dec 2026, 5:40:22 AM UTC</sub> | X Vault design revamp, phone Trash fix | v1.1.34 | [`f60e9ef`](https://github.com/jerrin-v/x-cashflow/commit/f60e9ef2003cb5d6865d9e3adaeb88a74a26dc9c) |
 <!-- latest-updates:end -->
 
 ## Open it
