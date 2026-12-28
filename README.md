@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Mon 28 Dec 2026, 10:05:49 AM UAE<br><sub>Mon 28 Dec 2026, 6:05:49 AM UTC</sub> | buttons and fields 44px, tab switches 48px in every UI size | v1.1.38 | [`de82cd3`](https://github.com/jerrin-v/x-cashflow/commit/de82cd3ede22eec62012c8b2fdade0224910ea3d) |
 | Sat 26 Dec 2026, 10:13:39 AM UAE<br><sub>Sat 26 Dec 2026, 6:13:39 AM UTC</sub> | loading card on start, shown at least 5 seconds | v1.1.37 | `5c0b006` |
 | Fri 25 Dec 2026, 12:57:46 PM UAE<br><sub>Fri 25 Dec 2026, 8:57:46 AM UTC</sub> | profile picture, Devices page | v1.1.35 | `06a2d11` |
-| Fri 25 Dec 2026, 9:40:22 AM UAE<br><sub>Fri 25 Dec 2026, 5:40:22 AM UTC</sub> | X Vault design revamp, phone Trash fix | v1.1.34 | `f60e9ef` |
 <!-- latest-updates:end -->
 
 ## Open it
