@@ -12,9 +12,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 01 Jan 2027, 8:06:07 PM UAE<br><sub>Fri 01 Jan 2027, 4:06:07 PM UTC</sub> | full backup includes the profile picture | v1.1.42 | [`d7b83be`](https://github.com/jerrin-v/x-cashflow/commit/d7b83bee9420fe9f44b2ad5e2468e2f2ceb8e763) |
 | Tue 29 Dec 2026, 5:40:31 PM UAE<br><sub>Tue 29 Dec 2026, 1:40:31 PM UTC</sub> | scroll bars stay clear of rounded corners | v1.1.41 | [`e2b8c0e`](https://github.com/jerrin-v/x-cashflow/commit/e2b8c0e9966cc0674466af16c04327ddc94d12cc) |
 | Mon 28 Dec 2026, 2:35:08 PM UAE<br><sub>Mon 28 Dec 2026, 10:35:08 AM UTC</sub> | phone backup card in Settings is grey like the cards around it | v1.1.40 | [`d467e2a`](https://github.com/jerrin-v/x-cashflow/commit/d467e2a15364a310abc1736bb157bec3c44af430) |
-| Mon 28 Dec 2026, 1:26:31 PM UAE<br><sub>Mon 28 Dec 2026, 9:26:31 AM UTC</sub> | portfolio colours and X Vault components, padding and overflow fixes, table on one line | v1.1.39 | [`feb3be7`](https://github.com/jerrin-v/x-cashflow/commit/feb3be79a79ccc8b01ae9f868a60be2599fb7b10) |
 <!-- latest-updates:end -->
 
 ## Open it
